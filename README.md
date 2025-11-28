@@ -1,0 +1,4 @@
+NAME-Ayushi Mishra
+SIC-23beca31
+LAB GRP-28
+LAB GRP: D1
